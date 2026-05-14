@@ -1,0 +1,282 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+    - navigation [ref=e6]:
+      - button "Overview" [ref=e7] [cursor=pointer]
+      - button "Agents" [ref=e8] [cursor=pointer]
+      - button "Memory" [ref=e9] [cursor=pointer]
+      - button "Search" [ref=e10] [cursor=pointer]
+      - button "Workspace" [ref=e11] [cursor=pointer]
+      - button "Settings" [ref=e12] [cursor=pointer]
+    - generic [ref=e15]: Agent
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e20]: Control Plane
+        - paragraph [ref=e21]: Operator-grade visibility for OpenClaw memory capture, search quality, and workspace state.
+      - generic [ref=e22]:
+        - generic [ref=e24]: Backend
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: URL
+            - generic [ref=e28]: https://ladybug-binjk.sprites.app
+          - generic [ref=e29]:
+            - generic [ref=e30]: Auth
+            - generic [ref=e31]: Configured
+      - generic [ref=e32]:
+        - generic [ref=e34]: Views
+        - button "Overview" [ref=e35] [cursor=pointer]
+        - button "Agents" [ref=e36] [cursor=pointer]
+        - button "Memory" [ref=e37] [cursor=pointer]
+        - button "Search" [ref=e38] [cursor=pointer]
+        - button "Workspace" [active] [ref=e39] [cursor=pointer]
+        - button "Settings" [ref=e40] [cursor=pointer]
+    - main [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: OpenClaw Fleet
+          - heading "Dashboard" [level=2] [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: Health Score
+            - generic [ref=e49]: "0"
+          - button "Refreshing..." [ref=e362] [cursor=pointer]
+      - generic [ref=e83]:
+        - article [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: Workspace Studio
+            - heading "default" [level=3] [ref=e87]
+            - paragraph [ref=e88]: "This slice proves the document-first foundation for the future note canvas: real notes, real boards, manual ingest, and graph neighborhoods over the same assets."
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: Workspace ID
+              - textbox "Workspace ID" [ref=e92]: default
+            - generic [ref=e93]:
+              - generic [ref=e94]: Project ID
+              - textbox "Project ID" [ref=e95]
+            - button "Load workspace" [ref=e96] [cursor=pointer]
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - strong [ref=e99]: notes
+            - generic [ref=e100]: enabled
+          - generic [ref=e101]:
+            - strong [ref=e102]: boards
+            - generic [ref=e103]: enabled
+          - generic [ref=e104]:
+            - strong [ref=e105]: connectors
+            - generic [ref=e106]: enabled
+          - generic [ref=e107]:
+            - strong [ref=e108]: graph view
+            - generic [ref=e109]: enabled
+          - generic [ref=e110]:
+            - strong [ref=e111]: manual ingest
+            - generic [ref=e112]: enabled
+          - generic [ref=e113]:
+            - strong [ref=e114]: auto ingest
+            - generic [ref=e115]: disabled
+        - generic [ref=e116]:
+          - complementary [ref=e117]:
+            - generic [ref=e118]:
+              - generic [ref=e119]:
+                - generic [ref=e120]:
+                  - generic [ref=e121]: Documents
+                  - heading "Note Store" [level=4] [ref=e122]
+                - generic [ref=e123]: 4 notes
+              - generic [ref=e124]:
+                - generic [ref=e125]:
+                  - generic [ref=e126]: Title
+                  - textbox "Title" [ref=e127]:
+                    - /placeholder: Agent workspace plan
+                - generic [ref=e128]:
+                  - generic [ref=e129]: Summary
+                  - textbox "Summary" [ref=e130]:
+                    - /placeholder: Why this page belongs on the canvas
+                - generic [ref=e131]:
+                  - generic [ref=e132]: Body
+                  - generic [ref=e133]:
+                    - toolbar [ref=e134]:
+                      - generic [ref=e135]:
+                        - group [ref=e136]:
+                          - radio "Undo Ctrl+Z" [disabled]:
+                            - generic:
+                              - img
+                        - group [ref=e137]:
+                          - radio "Redo Ctrl+Y" [disabled]:
+                            - generic:
+                              - img
+                      - separator [ref=e138]
+                      - combobox "Block type" [ref=e140] [cursor=pointer]:
+                        - generic: Block type
+                        - img [ref=e142]
+                      - combobox [ref=e144]
+                      - generic [ref=e145]:
+                        - group [ref=e146]:
+                          - radio "Bold" [ref=e147]:
+                            - img [ref=e149]
+                        - group [ref=e151]:
+                          - radio "Italic" [ref=e152]:
+                            - img [ref=e154]
+                        - group [ref=e156]:
+                          - radio "Underline" [ref=e157]:
+                            - img [ref=e159]
+                      - group [ref=e162]:
+                        - radio "Inline code format" [ref=e163]:
+                          - img [ref=e165]
+                      - separator [ref=e167]
+                      - group "toggle group" [ref=e169]:
+                        - radio "Bulleted list" [ref=e170]:
+                          - img [ref=e172]
+                        - radio "Numbered list" [ref=e174]:
+                          - img [ref=e176]
+                        - radio "Check list" [ref=e178]:
+                          - img [ref=e180]
+                      - button "Create link" [ref=e182]:
+                        - img [ref=e184]
+                      - button "Insert Table" [ref=e186]:
+                        - img [ref=e188]
+                      - button "Insert thematic break" [ref=e190]:
+                        - img [ref=e192]
+                      - group "toggle group" [ref=e196]:
+                        - radio "Rich text" [checked] [ref=e197]:
+                          - img [ref=e199]
+                        - radio "Diff mode" [ref=e204]:
+                          - img [ref=e206]
+                        - radio "Source mode" [ref=e211]:
+                          - img [ref=e213]
+                    - generic [ref=e219]:
+                      - textbox "editable markdown" [ref=e221]:
+                        - paragraph [ref=e222]
+                      - generic:
+                        - paragraph
+                - generic [ref=e223]:
+                  - generic [ref=e224]: Tags
+                  - textbox "Tags" [ref=e225]:
+                    - /placeholder: agents, canvas, graph
+                - button "Create note" [ref=e226] [cursor=pointer]
+              - generic [ref=e227]:
+                - button "solid-shell Theme System untagged" [ref=e228] [cursor=pointer]:
+                  - strong [ref=e229]: solid-shell Theme System
+                  - generic [ref=e230]: untagged
+                - button "solid-shell Theme System untagged" [ref=e231] [cursor=pointer]:
+                  - strong [ref=e232]: solid-shell Theme System
+                  - generic [ref=e233]: untagged
+                - button "solid-shell Theme System untagged" [ref=e234] [cursor=pointer]:
+                  - strong [ref=e235]: solid-shell Theme System
+                  - generic [ref=e236]: untagged
+                - button "Smoke Markdown Note Created during correct-worktree smoke test. smoke" [ref=e237] [cursor=pointer]:
+                  - strong [ref=e238]: Smoke Markdown Note
+                  - generic [ref=e239]: Created during correct-worktree smoke test.
+                  - generic [ref=e240]: smoke
+            - generic [ref=e241]:
+              - generic [ref=e242]:
+                - generic [ref=e243]:
+                  - generic [ref=e244]: Boards
+                  - heading "Canvas Assets" [level=4] [ref=e245]
+                - generic [ref=e246]: 5 boards
+              - generic [ref=e247]:
+                - generic [ref=e248]:
+                  - generic [ref=e249]: Board Title
+                  - textbox "Board Title" [ref=e250]:
+                    - /placeholder: Research map
+                - generic [ref=e251]:
+                  - generic [ref=e252]: Description
+                  - textbox "Description" [ref=e253]:
+                    - /placeholder: Intentional board summary for later manual ingest
+                - generic [ref=e254]:
+                  - generic [ref=e255]: Tags
+                  - textbox "Tags" [ref=e256]:
+                    - /placeholder: strategy, workspace
+                - button "Create board" [ref=e257] [cursor=pointer]
+              - generic [ref=e258]:
+                - button "solid-shell Frontend Dashboard 0 objects • 0 connectors • not_ingested" [ref=e259] [cursor=pointer]:
+                  - strong [ref=e260]: solid-shell Frontend Dashboard
+                  - generic [ref=e261]: 0 objects • 0 connectors • not_ingested
+                - button "solid-shell Frontend Dashboard 0 objects • 0 connectors • not_ingested" [ref=e262] [cursor=pointer]:
+                  - strong [ref=e263]: solid-shell Frontend Dashboard
+                  - generic [ref=e264]: 0 objects • 0 connectors • not_ingested
+                - button "solid-shell Frontend Dashboard 0 objects • 0 connectors • not_ingested" [ref=e265] [cursor=pointer]:
+                  - strong [ref=e266]: solid-shell Frontend Dashboard
+                  - generic [ref=e267]: 0 objects • 0 connectors • not_ingested
+                - button "example example 1 objects • 0 connectors • not_ingested" [ref=e268] [cursor=pointer]:
+                  - strong [ref=e269]: example
+                  - generic [ref=e270]: example
+                  - generic [ref=e271]: 1 objects • 0 connectors • not_ingested
+                - button "example example 0 objects • 0 connectors • not_ingested" [ref=e272] [cursor=pointer]:
+                  - strong [ref=e273]: example
+                  - generic [ref=e274]: example
+                  - generic [ref=e275]: 0 objects • 0 connectors • not_ingested
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - generic [ref=e278]:
+                - generic [ref=e279]: Infinite Canvas
+                - heading "solid-shell Frontend Dashboard" [level=4] [ref=e280]
+              - generic [ref=e281]:
+                - generic [ref=e282]:
+                  - button "Load board graph" [ref=e283] [cursor=pointer]
+                  - button "Save board" [ref=e284] [cursor=pointer]
+                  - button "Launch full canvas" [ref=e285] [cursor=pointer]
+                - generic [ref=e286]:
+                  - button "Add selected note" [ref=e287] [cursor=pointer]
+                  - button "Edit selected note" [ref=e288] [cursor=pointer]
+                  - button "Manual ingest" [ref=e289] [cursor=pointer]
+            - generic "Locked canvas preview" [ref=e290]:
+              - generic [ref=e293]:
+                - generic [ref=e294]: Locked Preview Viewport
+                - strong [ref=e295]: 0 objects
+                - paragraph [ref=e296]: 0 connectors ready for full-canvas inspection.
+                - button "Launch full canvas" [ref=e297] [cursor=pointer]
+            - generic [ref=e298]:
+              - generic [ref=e299]:
+                - strong [ref=e300]: Board summary
+                - paragraph
+                - paragraph [ref=e301]: 0 objects • 0 connectors
+              - generic [ref=e302]:
+                - strong [ref=e303]: Selected note for placement
+                - paragraph [ref=e304]: solid-shell Theme System
+        - article [ref=e306]:
+          - generic [ref=e307]:
+            - generic [ref=e308]:
+              - generic [ref=e309]: Selected Note
+              - heading "solid-shell Theme System" [level=4] [ref=e310]
+            - generic [ref=e311]:
+              - button "Edit Markdown" [ref=e312] [cursor=pointer]
+              - button "Load note graph" [ref=e313] [cursor=pointer]
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - strong [ref=e316]: Summary
+              - paragraph
+            - generic [ref=e317]:
+              - strong [ref=e318]: Markdown
+              - paragraph [ref=e319]: Test
+            - generic [ref=e320]:
+              - strong [ref=e321]: Graph status
+              - paragraph [ref=e322]: not_ingested
+        - generic [ref=e323]:
+          - article [ref=e324]:
+            - generic [ref=e326]:
+              - generic [ref=e327]: Graph Picker
+              - heading "Add-to-canvas search" [level=4] [ref=e328]
+            - generic [ref=e329]:
+              - textbox "Search notes or graph entities" [ref=e330]
+              - button "Search" [ref=e331] [cursor=pointer]
+            - paragraph [ref=e333]: Search results here represent items the workspace canvas can place on the board as note cards or graph references.
+          - article [ref=e334]:
+            - generic [ref=e335]:
+              - generic [ref=e336]:
+                - generic [ref=e337]: Graph View
+                - heading "solid-shell Frontend Dashboard" [level=4] [ref=e343]
+              - generic [ref=e339]: 10 nodes / 3 edges
+            - paragraph [ref=e340]: Graph view centered on board solid-shell Frontend Dashboard.
+            - generic [ref=e344]:
+              - generic [ref=e345]:
+                - generic [ref=e346]:
+                  - strong [ref=e347]: solid-shell Frontend Dashboard
+                  - generic [ref=e348]: 10 nodes / 3 visible edges
+                - generic [ref=e349]:
+                  - button "Fit" [ref=e350] [cursor=pointer]
+                  - button "Pause" [ref=e351] [cursor=pointer]
+                  - button "Hide labels" [ref=e352] [cursor=pointer]
+              - generic [ref=e357]:
+                - generic [ref=e358]: Graph Interaction
+                - strong [ref=e359]: Click a node or edge
+                - paragraph [ref=e360]: Drag nodes to inspect clusters, pan the canvas, or fit the graph back into view.

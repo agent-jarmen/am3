@@ -1,0 +1,71 @@
+{
+  "wave_id": "w-workspace-canvas-foundation",
+  "status": "active",
+  "tasks": [
+    {
+      "id": "WCF-00",
+      "title": "Lock workspace canvas backend contract and local wave ownership",
+      "status": "completed",
+      "owner": "orchestrator",
+      "depends_on": [],
+      "write_scope": [
+        "docs/plans/tldraw-memory-graph-workspace-plan.md",
+        "docs/plans/workspace-canvas-api-data-model-spec.md",
+        ".planning/execution/workspace-canvas-foundation/README.md",
+        ".planning/execution/workspace-canvas-foundation/tasks.json"
+      ],
+      "verify": [],
+      "handoff_path": ".planning/execution/handoffs/w-workspace-canvas-foundation/WCF-00.md"
+    },
+    {
+      "id": "WCF-01",
+      "title": "Implement workspace backend foundation: models, storage, routes, and one focused test slice",
+      "status": "in_progress",
+      "owner": "orchestrator",
+      "depends_on": [
+        "WCF-00"
+      ],
+      "write_scope": [
+        "src/am_server/app.py",
+        "src/am_server/dependencies.py",
+        "src/am_server/models.py",
+        "src/am_server/routes/workspace.py",
+        "src/agentic_memory/workspace/**",
+        "tests/test_workspace_routes.py"
+      ],
+      "do_not_touch": [
+        "packages/am-dashboard/**",
+        "desktop_shell/**",
+        "packages/am-openclaw/**",
+        "docs/openclaw/**"
+      ],
+      "verify": [
+        "python -m pytest tests/test_workspace_routes.py -q"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w-workspace-canvas-foundation/WCF-01.md"
+    },
+    {
+      "id": "WCF-02",
+      "title": "Bridge workspace routes into the desktop shell and scaffold the first dashboard workspace pane",
+      "status": "in_progress",
+      "owner": "orchestrator",
+      "depends_on": [
+        "WCF-00"
+      ],
+      "write_scope": [
+        "desktop_shell/app.py",
+        "packages/am-dashboard/src/App.tsx",
+        "packages/am-dashboard/src/styles.css",
+        "packages/am-dashboard/src/features/workspace/**"
+      ],
+      "verify": [
+        "cd packages/am-dashboard && npm run typecheck",
+        "cd packages/am-dashboard && npm run build"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w-workspace-canvas-foundation/WCF-02.md"
+    }
+  ],
+  "merge_gates": [
+    "python -m pytest tests/test_workspace_routes.py -q"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "active_wave_id": "w17-openclaw-hosted-beta-and-dual-mode",
+  "phase": "17-openclaw-hosted-beta-and-dual-mode",
+  "tasks": [
+    {
+      "id": "W17-HB-00",
+      "title": "Lock execution contract for the OpenClaw hosted beta + dual-mode wave",
+      "status": "completed",
+      "owner": "orchestrator",
+      "depends_on": [],
+      "write_scope": [
+        ".planning/PROJECT.md",
+        ".planning/ROADMAP.md",
+        ".planning/STATE.md",
+        ".planning/execution/README.md",
+        ".planning/execution/ROADMAP.md",
+        ".planning/execution/tasks.json",
+        ".planning/phases/17-openclaw-hosted-beta-and-dual-mode/17-CONTEXT.md",
+        ".planning/phases/17-openclaw-hosted-beta-and-dual-mode/17-UAT.md",
+        ".planning/phases/17-openclaw-hosted-beta-and-dual-mode/17-TASKS.md",
+        ".planning/phases/17-openclaw-hosted-beta-and-dual-mode/17-01-PLAN.md"
+      ],
+      "verify": [],
+      "handoff_path": ".planning/execution/handoffs/w17-openclaw-hosted-beta-and-dual-mode/W17-HB-00.md"
+    },
+    {
+      "id": "W17-HB-01",
+      "title": "Lock the managed vs self-hosted contract for backend onboarding, hosted auth, provider-key ownership, and operator-vs-user expectations",
+      "status": "pending",
+      "owner": "contract",
+      "depends_on": [
+        "W17-HB-00"
+      ],
+      "write_scope": [
+        "src/am_server/app.py",
+        "src/am_server/models.py",
+        "src/am_server/routes/health.py",
+        "docs/openclaw/DEPLOYMENT_RUNBOOK.md"
+      ],
+      "do_not_touch": [
+        "packages/am-openclaw/**",
+        "src/agentic_memory/product/state.py",
+        "tests/**",
+        ".github/workflows/**",
+        "desktop_shell/**"
+      ],
+      "verify": [
+        "python -m pytest tests/test_am_server.py tests/test_openclaw_contract.py -q"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w17-openclaw-hosted-beta-and-dual-mode/W17-HB-01.md"
+    },
+    {
+      "id": "W17-HB-02",
+      "title": "Implement backend hosted-beta auth, workspace-bound API keys, usage metering, and operator provisioning helpers",
+      "status": "pending",
+      "owner": "backend",
+      "depends_on": [
+        "W17-HB-01"
+      ],
+      "write_scope": [
+        "src/am_server/**",
+        "src/agentic_memory/product/state.py"
+      ],
+      "do_not_touch": [
+        "docs/**",
+        "packages/am-openclaw/**",
+        "desktop_shell/**",
+        ".github/workflows/**"
+      ],
+      "verify": [
+        "python -m pytest tests/test_am_server.py tests/test_openclaw_contract.py -q"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w17-openclaw-hosted-beta-and-dual-mode/W17-HB-02.md"
+    },
+    {
+      "id": "W17-HB-03",
+      "title": "Implement plugin-side hosted vs self-hosted setup and doctor UX with clearer resolved backend defaults",
+      "status": "pending",
+      "owner": "plugin-ux",
+      "depends_on": [
+        "W17-HB-01"
+      ],
+      "write_scope": [
+        "packages/am-openclaw/**"
+      ],
+      "do_not_touch": [
+        "src/am_server/**",
+        "docs/**",
+        "desktop_shell/**",
+        ".github/workflows/**"
+      ],
+      "verify": [
+        "npm run build:openclaw",
+        "npm run test:openclaw",
+        "npm run typecheck:openclaw"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w17-openclaw-hosted-beta-and-dual-mode/W17-HB-03.md"
+    },
+    {
+      "id": "W17-HB-04",
+      "title": "Rewrite managed-beta and self-hosted docs/runbooks around the current GCP VM deployment and the supported dual-mode setup path",
+      "status": "pending",
+      "owner": "docs-ops",
+      "depends_on": [
+        "W17-HB-01"
+      ],
+      "write_scope": [
+        "docs/openclaw/**",
+        "docs/INSTALLATION.md",
+        "docs/TROUBLESHOOTING.md",
+        "docs/SETUP_FULL_STACK.md",
+        "docker-compose.prod.yml"
+      ],
+      "do_not_touch": [
+        "src/**",
+        "packages/am-openclaw/**",
+        "desktop_shell/**",
+        ".github/workflows/**"
+      ],
+      "verify": [
+        "Get-ChildItem docs/openclaw",
+        "Get-ChildItem docs | Select-String -Pattern 'managed|self-hosted|agentic-memory-openclaw|doctor'"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w17-openclaw-hosted-beta-and-dual-mode/W17-HB-04.md"
+    },
+    {
+      "id": "W17-HB-05",
+      "title": "Close the hosted-beta integration gate with backend, plugin, and docs truth aligned to the dual-mode contract",
+      "status": "pending",
+      "owner": "orchestrator",
+      "depends_on": [
+        "W17-HB-02",
+        "W17-HB-03",
+        "W17-HB-04"
+      ],
+      "write_scope": [
+        "tests/test_am_server.py",
+        "tests/test_openclaw_contract.py",
+        "packages/am-openclaw/tests/**"
+      ],
+      "verify": [
+        "python -m pytest tests/test_am_server.py tests/test_openclaw_contract.py -q",
+        "npm run build:openclaw",
+        "npm run test:openclaw",
+        "npm run typecheck:openclaw"
+      ],
+      "handoff_path": ".planning/execution/handoffs/w17-openclaw-hosted-beta-and-dual-mode/W17-HB-05.md"
+    }
+  ],
+  "merge_gates": [
+    "python -m pytest tests/test_am_server.py tests/test_openclaw_contract.py -q",
+    "npm run build:openclaw",
+    "npm run test:openclaw",
+    "npm run typecheck:openclaw"
+  ]
+}

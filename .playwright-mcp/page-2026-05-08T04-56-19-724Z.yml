@@ -1,0 +1,83 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+  - main [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: Agentic Memory Workspace
+          - heading "solid-shell Frontend Dashboard" [level=3] [ref=e13]
+        - generic [ref=e14]:
+          - button "Hide assets" [active] [ref=e90] [cursor=pointer]
+          - button "Hide AI" [ref=e16] [cursor=pointer]
+          - button "Reload" [ref=e17] [cursor=pointer]
+          - button "New canvas" [ref=e18] [cursor=pointer]
+          - button "Save" [ref=e19] [cursor=pointer]
+          - button "Add note" [ref=e20] [cursor=pointer]
+          - button "Edit note" [ref=e21] [cursor=pointer]
+          - button "Publish" [ref=e22] [cursor=pointer]
+          - button "Dashboard" [ref=e23] [cursor=pointer]
+      - complementary "Workspace canvas controls" [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - generic [ref=e28]: Boards
+              - heading "Canvases" [level=4] [ref=e29]
+            - button "New" [ref=e30] [cursor=pointer]
+          - generic [ref=e31]:
+            - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e32] [cursor=pointer]:
+              - strong [ref=e33]: solid-shell Frontend Dashboard
+              - generic [ref=e34]: 0 objects / 0 connectors
+            - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e35] [cursor=pointer]:
+              - strong [ref=e36]: solid-shell Frontend Dashboard
+              - generic [ref=e37]: 0 objects / 0 connectors
+            - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e38] [cursor=pointer]:
+              - strong [ref=e39]: solid-shell Frontend Dashboard
+              - generic [ref=e40]: 0 objects / 0 connectors
+            - button "example 1 objects / 0 connectors" [ref=e41] [cursor=pointer]:
+              - strong [ref=e42]: example
+              - generic [ref=e43]: 1 objects / 0 connectors
+            - button "example 0 objects / 0 connectors" [ref=e44] [cursor=pointer]:
+              - strong [ref=e45]: example
+              - generic [ref=e46]: 0 objects / 0 connectors
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - generic [ref=e50]: Notes
+              - heading "Placement" [level=4] [ref=e51]
+            - generic [ref=e52]: "4"
+          - generic [ref=e53]:
+            - button "solid-shell Theme System" [ref=e54] [cursor=pointer]:
+              - strong [ref=e55]: solid-shell Theme System
+            - button "solid-shell Theme System" [ref=e56] [cursor=pointer]:
+              - strong [ref=e57]: solid-shell Theme System
+            - button "solid-shell Theme System" [ref=e58] [cursor=pointer]:
+              - strong [ref=e59]: solid-shell Theme System
+            - button "Smoke Markdown Note Created during correct-worktree smoke test." [ref=e60] [cursor=pointer]:
+              - strong [ref=e61]: Smoke Markdown Note
+              - generic [ref=e62]: Created during correct-worktree smoke test.
+      - complementary "Canvas AI assistant" [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]: Canvas AI
+            - heading "Assistant" [level=4] [ref=e67]
+          - button "Hide" [ref=e68] [cursor=pointer]
+        - generic [ref=e69]:
+          - strong [ref=e70]: "Model: openrouter/free"
+          - text: "Board: solid-shell Frontend Dashboard. Live canvas objects: 0; connectors: 0. Persisted graph objects: 0; connectors: 0. No readable cards are on the canvas yet."
+        - generic [ref=e72]:
+          - strong [ref=e73]: AI
+          - paragraph [ref=e74]: I can inspect this OpenClaw-connected canvas snapshot, summarize what the local agent can see, and suggest what to place or connect next.
+        - generic [ref=e75]:
+          - textbox "Ask about this canvas" [ref=e76]
+          - button "Send" [ref=e77] [cursor=pointer]
+      - main [ref=e78]:
+        - img [ref=e81]
+      - navigation "Workspace canvas tools" [ref=e82]:
+        - button "Select" [pressed] [ref=e83] [cursor=pointer]
+        - button "Pan" [ref=e84] [cursor=pointer]
+        - button "Connect" [ref=e85] [cursor=pointer]
+        - button "Note" [ref=e86] [cursor=pointer]
+        - button "Undo" [disabled] [ref=e87] [cursor=pointer]
+        - button "Delete" [disabled] [ref=e88] [cursor=pointer]
+        - button "Recover" [ref=e89] [cursor=pointer]

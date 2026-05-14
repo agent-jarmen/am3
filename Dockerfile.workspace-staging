@@ -1,0 +1,52 @@
+# Workspace staging image.
+#
+# This image intentionally packages the full workspace app rather than only the
+# Vite bundle:
+#
+# - the Node stage builds `packages/am-dashboard` into `desktop_shell/static`
+# - the Python stage carries both `am-server` and `desktop_shell`
+# - docker-compose chooses which process to run from the same image
+#
+# Keeping both processes in one image ensures staging tests the same code SHA
+# for the browser shell, shell proxy routes, and backend workspace routes.
+
+FROM node:22-bookworm-slim AS dashboard-build
+
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+COPY packages/am-dashboard/package.json packages/am-dashboard/package.json
+COPY packages/am-openclaw/package.json packages/am-openclaw/package.json
+COPY packages/am-sync-neo4j/package.json packages/am-sync-neo4j/package.json
+COPY packages/am-temporal-kg/package.json packages/am-temporal-kg/package.json
+
+RUN npm ci
+
+COPY packages/am-dashboard packages/am-dashboard
+COPY desktop_shell desktop_shell
+
+RUN npm run typecheck --workspace packages/am-dashboard \
+    && npm run test --workspace packages/am-dashboard \
+    && npm run build --workspace packages/am-dashboard
+
+FROM python:3.12-slim AS runtime
+
+WORKDIR /app
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends curl gcc \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY pyproject.toml requirements.txt README.md LICENSE ./
+COPY src src
+COPY desktop_shell desktop_shell
+COPY --from=dashboard-build /app/desktop_shell/static desktop_shell/static
+
+RUN pip install --no-cache-dir -e .
+
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONPATH=/app:/app/src
+
+EXPOSE 3030 8765
+
+CMD ["python", "-m", "desktop_shell", "--host", "0.0.0.0", "--port", "3030", "--backend-url", "http://am-server:8765"]

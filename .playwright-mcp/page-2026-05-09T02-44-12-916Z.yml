@@ -1,0 +1,31 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+  - main [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: Canvas
+          - heading "Untitled canvas 7" [level=3] [ref=e13]
+        - generic [ref=e14]:
+          - button "Assets" [ref=e15] [cursor=pointer]
+          - button "Save" [ref=e16] [cursor=pointer]
+          - button "Exit" [ref=e17] [cursor=pointer]
+      - main [ref=e18]:
+        - article [ref=e44]:
+          - generic [ref=e45]: Markdown note
+          - strong [ref=e46]: Untitled
+          - paragraph [ref=e47]: hello world
+        - navigation "Workspace canvas tools" [ref=e20]:
+          - button "Select and move canvas objects" [pressed] [ref=e21] [cursor=pointer]:
+            - img [ref=e22]
+          - button "Pan around the infinite canvas" [ref=e24] [cursor=pointer]:
+            - img [ref=e25]
+          - button "Connect two cards with a graph edge" [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+          - button "Create or place a Markdown-backed note card" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+          - button "Undo the last canvas edit" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+          - button "Delete the selected card or connector" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]

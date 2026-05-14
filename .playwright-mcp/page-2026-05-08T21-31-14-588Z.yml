@@ -1,0 +1,49 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+  - main [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: Canvas
+          - heading "Untitled canvas 6" [level=3] [ref=e13]
+        - generic [ref=e14]:
+          - button "Assets" [ref=e15] [cursor=pointer]
+          - button "Save" [ref=e16] [cursor=pointer]
+          - button "Exit" [ref=e17] [cursor=pointer]
+      - complementary "Workspace canvas controls" [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - generic [ref=e22]: Boards
+              - heading "Canvases" [level=4] [ref=e23]
+            - button "New" [ref=e24] [cursor=pointer]
+          - generic [ref=e25]:
+            - button "Untitled canvas 6 0 objects / 0 connectors" [ref=e26] [cursor=pointer]:
+              - strong [ref=e27]: Untitled canvas 6
+              - generic [ref=e28]: 0 objects / 0 connectors
+            - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e29] [cursor=pointer]:
+              - strong [ref=e30]: solid-shell Frontend Dashboard
+              - generic [ref=e31]: 0 objects / 0 connectors
+            - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e32] [cursor=pointer]:
+              - strong [ref=e33]: solid-shell Frontend Dashboard
+              - generic [ref=e34]: 0 objects / 0 connectors
+            - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e35] [cursor=pointer]:
+              - strong [ref=e36]: solid-shell Frontend Dashboard
+              - generic [ref=e37]: 0 objects / 0 connectors
+            - button "example 1 objects / 0 connectors" [ref=e38] [cursor=pointer]:
+              - strong [ref=e39]: example
+              - generic [ref=e40]: 1 objects / 0 connectors
+            - button "example 0 objects / 0 connectors" [ref=e41] [cursor=pointer]:
+              - strong [ref=e42]: example
+              - generic [ref=e43]: 0 objects / 0 connectors
+      - main [ref=e44]:
+        - img [ref=e47]
+      - navigation "Workspace canvas tools" [ref=e48]:
+        - button "Select" [pressed] [ref=e49] [cursor=pointer]
+        - button "Pan" [ref=e50] [cursor=pointer]
+        - button "Connect" [ref=e51] [cursor=pointer]
+        - button "Note" [ref=e52] [cursor=pointer]
+        - button "Undo" [disabled] [ref=e53] [cursor=pointer]
+        - button "Delete" [disabled] [ref=e54] [cursor=pointer]
+        - button "Recover" [ref=e55] [cursor=pointer]

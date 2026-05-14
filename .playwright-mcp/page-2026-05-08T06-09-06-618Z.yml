@@ -1,0 +1,127 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button "Toggle sidebar" [ref=e5] [cursor=pointer]:
+      - img [ref=e6]
+    - generic [ref=e8]: Agentic Memory
+    - navigation [ref=e9]:
+      - button "Graph" [ref=e10] [cursor=pointer]
+      - button "Notes" [ref=e11] [cursor=pointer]
+      - button "Boards" [ref=e12] [cursor=pointer]
+      - button "Canvas" [ref=e13] [cursor=pointer]
+      - button "Settings" [ref=e14] [cursor=pointer]
+    - generic [ref=e17]: Agent
+    - button "Toggle agent panel" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e22]:
+    - complementary [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e26]: Navigate
+        - button "Graph" [ref=e27] [cursor=pointer]
+        - button "Notes" [ref=e28] [cursor=pointer]
+        - button "Boards" [ref=e29] [cursor=pointer]
+        - button "Canvas" [ref=e30] [cursor=pointer]
+        - button "Settings" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - generic [ref=e34]: Workspace
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: Workspace ID
+            - textbox "Workspace ID" [ref=e38]: default
+          - generic [ref=e39]:
+            - generic [ref=e40]: Project ID
+            - textbox "Project ID" [ref=e41]:
+              - /placeholder: optional
+          - button "Load Workspace" [ref=e42] [cursor=pointer]
+    - main [ref=e43]:
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]: Agentic Memory Workspace
+            - heading "solid-shell Frontend Dashboard" [level=3] [ref=e67]
+          - generic [ref=e68]:
+            - button "Assets" [ref=e69] [cursor=pointer]
+            - button "Hide AI" [ref=e70] [cursor=pointer]
+            - button "Reload" [ref=e71] [cursor=pointer]
+            - button "New canvas" [ref=e72] [cursor=pointer]
+            - button "Save" [ref=e73] [cursor=pointer]
+            - button "Add note" [ref=e74] [cursor=pointer]
+            - button "Edit note" [ref=e75] [cursor=pointer]
+            - button "Publish" [ref=e76] [cursor=pointer]
+            - button "Dashboard" [ref=e77] [cursor=pointer]
+        - complementary "Workspace canvas controls" [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - generic [ref=e82]: Boards
+                - heading "Canvases" [level=4] [ref=e83]
+              - button "New" [ref=e84] [cursor=pointer]
+            - generic [ref=e85]:
+              - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e86] [cursor=pointer]:
+                - strong [ref=e87]: solid-shell Frontend Dashboard
+                - generic [ref=e88]: 0 objects / 0 connectors
+              - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e89] [cursor=pointer]:
+                - strong [ref=e90]: solid-shell Frontend Dashboard
+                - generic [ref=e91]: 0 objects / 0 connectors
+              - button "solid-shell Frontend Dashboard 0 objects / 0 connectors" [ref=e92] [cursor=pointer]:
+                - strong [ref=e93]: solid-shell Frontend Dashboard
+                - generic [ref=e94]: 0 objects / 0 connectors
+              - button "example 1 objects / 0 connectors" [ref=e95] [cursor=pointer]:
+                - strong [ref=e96]: example
+                - generic [ref=e97]: 1 objects / 0 connectors
+              - button "example 0 objects / 0 connectors" [ref=e98] [cursor=pointer]:
+                - strong [ref=e99]: example
+                - generic [ref=e100]: 0 objects / 0 connectors
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e104]: Notes
+                - heading "Placement" [level=4] [ref=e105]
+              - generic [ref=e106]: "4"
+            - generic [ref=e107]:
+              - button "solid-shell Theme System" [ref=e108] [cursor=pointer]:
+                - strong [ref=e109]: solid-shell Theme System
+              - button "solid-shell Theme System" [ref=e110] [cursor=pointer]:
+                - strong [ref=e111]: solid-shell Theme System
+              - button "solid-shell Theme System" [ref=e112] [cursor=pointer]:
+                - strong [ref=e113]: solid-shell Theme System
+              - button "Smoke Markdown Note Created during correct-worktree smoke test." [ref=e114] [cursor=pointer]:
+                - strong [ref=e115]: Smoke Markdown Note
+                - generic [ref=e116]: Created during correct-worktree smoke test.
+        - complementary "Canvas AI assistant" [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e120]: Canvas AI
+              - heading "Assistant" [level=4] [ref=e121]
+            - button "Hide" [ref=e122] [cursor=pointer]
+          - generic [ref=e123]:
+            - strong [ref=e124]: "Model: openrouter/free"
+            - text: "Board: solid-shell Frontend Dashboard. Live canvas objects: 0; connectors: 0. Persisted graph objects: 0; connectors: 0. No readable cards are on the canvas yet."
+          - generic [ref=e126]:
+            - strong [ref=e127]: AI
+            - paragraph [ref=e128]: I can inspect the current workspace canvas, summarize the board, and help connect notes, entities, and graph context.
+          - generic [ref=e129]:
+            - textbox "Ask about this canvas" [ref=e130]
+            - button "Send" [ref=e131] [cursor=pointer]
+        - main [ref=e132]:
+          - img [ref=e135]
+        - navigation "Workspace canvas tools" [ref=e136]:
+          - button "Select" [pressed] [ref=e137] [cursor=pointer]
+          - button "Pan" [ref=e138] [cursor=pointer]
+          - button "Connect" [ref=e139] [cursor=pointer]
+          - button "Note" [ref=e140] [cursor=pointer]
+          - button "Undo" [disabled] [ref=e141] [cursor=pointer]
+          - button "Delete" [disabled] [ref=e142] [cursor=pointer]
+          - button "Recover" [ref=e143] [cursor=pointer]
+    - complementary [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Agent" [level=4] [ref=e47]
+        - button "Close agent panel" [ref=e48] [cursor=pointer]:
+          - img [ref=e49]
+      - generic [ref=e52]: I'm your Agentic Memory assistant. Ask me about your graph, notes, or canvas.
+      - generic [ref=e53]:
+        - textbox "Ask the agent..." [ref=e54]
+        - button "Send" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+  - generic [ref=e59] [cursor=pointer]:
+    - generic [ref=e60]: "> CYPHER"
+    - generic [ref=e61]: Query your memory graph

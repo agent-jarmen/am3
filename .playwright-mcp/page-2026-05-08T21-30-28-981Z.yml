@@ -1,0 +1,113 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+    - navigation [ref=e6]:
+      - button "Overview" [ref=e7] [cursor=pointer]
+      - button "Agents" [ref=e8] [cursor=pointer]
+      - button "Memory" [ref=e9] [cursor=pointer]
+      - button "Search" [ref=e10] [cursor=pointer]
+      - button "Workspace" [ref=e11] [cursor=pointer]
+      - button "Settings" [ref=e12] [cursor=pointer]
+    - generic [ref=e15]: Agent
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e20]: Control Plane
+        - paragraph [ref=e21]: Operator-grade visibility for OpenClaw memory capture, search quality, and workspace state.
+      - generic [ref=e22]:
+        - generic [ref=e24]: Backend
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: URL
+            - generic [ref=e28]: https://ladybug-binjk.sprites.app
+          - generic [ref=e29]:
+            - generic [ref=e30]: Auth
+            - generic [ref=e31]: Configured
+      - generic [ref=e32]:
+        - generic [ref=e34]: Views
+        - button "Overview" [ref=e35] [cursor=pointer]
+        - button "Agents" [ref=e36] [cursor=pointer]
+        - button "Memory" [ref=e37] [cursor=pointer]
+        - button "Search" [ref=e38] [cursor=pointer]
+        - button "Workspace" [ref=e39] [cursor=pointer]
+        - button "Settings" [ref=e40] [cursor=pointer]
+    - main [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: OpenClaw Fleet
+          - heading "Dashboard" [level=2] [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: Health Score
+            - generic [ref=e49]: "0"
+          - button "Refreshing..." [ref=e161] [cursor=pointer]
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - textbox "Search notes or graph entities" [ref=e86]
+            - button "Search" [ref=e87] [cursor=pointer]
+          - generic [ref=e88]:
+            - button "Canvas mode" [ref=e89] [cursor=pointer]
+            - generic [ref=e90]: 159 nodes / 163 edges
+        - generic [ref=e91]:
+          - complementary [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]: Scopes
+              - button "‹" [ref=e95] [cursor=pointer]
+            - generic [ref=e96]:
+              - generic [ref=e97]:
+                - generic [ref=e98]: Repos
+                - button "All" [ref=e99] [cursor=pointer]
+              - generic [ref=e100]:
+                - button "m26pipeline 22842" [ref=e101] [cursor=pointer]:
+                  - generic [ref=e102]: m26pipeline
+                  - generic [ref=e103]: "22842"
+                - button "agentic-memory 15409" [active] [ref=e104] [cursor=pointer]:
+                  - generic [ref=e105]: agentic-memory
+                  - generic [ref=e106]: "15409"
+                - button "AI-CONTENT-CREATION-PIPELINE 979" [ref=e107] [cursor=pointer]:
+                  - generic [ref=e108]: AI-CONTENT-CREATION-PIPELINE
+                  - generic [ref=e109]: "979"
+                - button "agentic-memory-vm-branch 968" [ref=e110] [cursor=pointer]:
+                  - generic [ref=e111]: agentic-memory-vm-branch
+                  - generic [ref=e112]: "968"
+                - button "app 5" [ref=e113] [cursor=pointer]:
+                  - generic [ref=e114]: app
+                  - generic [ref=e115]: "5"
+            - generic [ref=e116]:
+              - generic [ref=e118]: Projects
+              - generic [ref=e119]:
+                - button "agentic-memory 114" [ref=e120] [cursor=pointer]:
+                  - generic [ref=e121]: agentic-memory
+                  - generic [ref=e122]: "114"
+                - button "jarmen423/agentic-memory 29" [ref=e123] [cursor=pointer]:
+                  - generic [ref=e124]: jarmen423/agentic-memory
+                  - generic [ref=e125]: "29"
+                - button "D:\\code\\agentic-memory 23" [ref=e126] [cursor=pointer]:
+                  - generic [ref=e127]: D:\code\agentic-memory
+                  - generic [ref=e128]: "23"
+                - button "D:\\code\\agentic-memory-vm-branch 20" [ref=e129] [cursor=pointer]:
+                  - generic [ref=e130]: D:\code\agentic-memory-vm-branch
+                  - generic [ref=e131]: "20"
+                - button "web-capture-extension 18" [ref=e132] [cursor=pointer]:
+                  - generic [ref=e133]: web-capture-extension
+                  - generic [ref=e134]: "18"
+                - button "agentic-memory-obsidian-clone 11" [ref=e135] [cursor=pointer]:
+                  - generic [ref=e136]: agentic-memory-obsidian-clone
+                  - generic [ref=e137]: "11"
+                - button "job-search 6" [ref=e138] [cursor=pointer]:
+                  - generic [ref=e139]: job-search
+                  - generic [ref=e140]: "6"
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - generic [ref=e144]:
+                - strong [ref=e145]: Explore / agentic-memory
+                - generic [ref=e146]: 159 nodes / 163 visible edges
+              - generic [ref=e147]:
+                - button "Fit" [ref=e148] [cursor=pointer]
+                - button "Pause" [ref=e149] [cursor=pointer]
+                - button "Hide labels" [ref=e150] [cursor=pointer]
+            - generic [ref=e155]:
+              - generic [ref=e156]: Graph Interaction
+              - strong [ref=e157]: Click a node or edge
+              - paragraph [ref=e158]: Drag nodes to inspect clusters, pan the canvas, or fit the graph back into view.

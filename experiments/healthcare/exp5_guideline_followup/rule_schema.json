@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentmemorylabs.local/healthcare/exp5/rule_schema.json",
+  "title": "Exp 5 Guideline Follow-Up Rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "status",
+    "authority",
+    "target_population",
+    "trigger_criteria",
+    "recommended_action",
+    "evaluation"
+  ],
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "description": "Stable identifier used by task generation and dashboard rows."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["seed", "review_needed", "approved", "retired"],
+      "description": "Lifecycle state. Only approved rules should be used for final benchmark runs."
+    },
+    "authority": {
+      "type": "object",
+      "required": ["source_name", "citation_url"],
+      "properties": {
+        "source_name": { "type": "string" },
+        "citation_url": { "type": "string" },
+        "guideline_title": { "type": "string" },
+        "publication_or_update_date": { "type": "string" },
+        "section": { "type": "string" },
+        "evidence_strength": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "target_population": {
+      "type": "object",
+      "description": "Computable patient inclusion logic.",
+      "properties": {
+        "age_range": { "type": "string" },
+        "condition_patterns": { "type": "array", "items": { "type": "string" } },
+        "medication_patterns": { "type": "array", "items": { "type": "string" } },
+        "observation_patterns": { "type": "array", "items": { "type": "string" } },
+        "encounter_patterns": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "trigger_criteria": {
+      "type": "array",
+      "description": "All required evidence patterns for a patient to be considered a positive case.",
+      "items": {
+        "type": "object",
+        "required": ["criterion_id", "description", "evidence_query_hint"],
+        "properties": {
+          "criterion_id": { "type": "string" },
+          "description": { "type": "string" },
+          "evidence_query_hint": { "type": "string" },
+          "time_window": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "exclusions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Patient features that should remove a candidate from the positive set."
+    },
+    "recommended_action": {
+      "type": "object",
+      "required": ["summary", "action_type"],
+      "properties": {
+        "summary": { "type": "string" },
+        "action_type": {
+          "type": "string",
+          "enum": ["follow_up", "monitoring", "workup", "medication_review", "screening", "triage"]
+        },
+        "urgency": {
+          "type": "string",
+          "enum": ["routine", "soon", "urgent", "review_only"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "evaluation": {
+      "type": "object",
+      "required": ["positive_case_definition", "required_trace_elements"],
+      "properties": {
+        "positive_case_definition": { "type": "string" },
+        "negative_case_definition": { "type": "string" },
+        "required_trace_elements": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "primary_metrics": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

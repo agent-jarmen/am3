@@ -1,0 +1,10 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: Agentic Memory Workspace
+      - heading "Notes, canvas, and graph memory" [level=1] [ref=e7]
+      - paragraph [ref=e8]: A first-party workspace surface for writing notes, arranging boards, visualizing memory graphs, and working with the Agentic Memory agent.
+    - link "OpenClaw companion" [ref=e9] [cursor=pointer]:
+      - /url: "?app=openclaw"
+  - main [ref=e10]:
+    - generic [ref=e11]: Loading workspace contracts…

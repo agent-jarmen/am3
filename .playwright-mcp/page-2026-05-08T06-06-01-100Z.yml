@@ -1,0 +1,65 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button "Toggle sidebar" [ref=e5] [cursor=pointer]:
+      - img [ref=e6]
+    - generic [ref=e8]: Agentic Memory
+    - navigation [ref=e9]:
+      - button "Graph" [ref=e10] [cursor=pointer]
+      - button "Notes" [ref=e11] [cursor=pointer]
+      - button "Boards" [ref=e12] [cursor=pointer]
+      - button "Canvas" [ref=e13] [cursor=pointer]
+      - button "Settings" [ref=e14] [cursor=pointer]
+    - generic [ref=e17]: Agent
+    - button "Toggle agent panel" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e22]:
+    - complementary [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e26]: Navigate
+        - button "Graph" [ref=e27] [cursor=pointer]
+        - button "Notes" [ref=e28] [cursor=pointer]
+        - button "Boards" [ref=e29] [cursor=pointer]
+        - button "Canvas" [ref=e30] [cursor=pointer]
+        - button "Settings" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - generic [ref=e34]: Workspace
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: Workspace ID
+            - textbox "Workspace ID" [ref=e38]: default
+          - generic [ref=e39]:
+            - generic [ref=e40]: Project ID
+            - textbox "Project ID" [ref=e41]:
+              - /placeholder: optional
+          - button "Load Workspace" [ref=e42] [cursor=pointer]
+    - main [ref=e43]:
+      - generic [ref=e63]:
+        - article [ref=e64]:
+          - generic [ref=e66]:
+            - generic [ref=e67]: Graph Picker
+            - heading "Add-to-canvas search" [level=4] [ref=e68]
+          - generic [ref=e69]:
+            - textbox "Search notes or graph entities" [ref=e70]
+            - button "Search" [ref=e71] [cursor=pointer]
+          - paragraph [ref=e73]: Search results here represent items the workspace canvas can place on the board as note cards or graph references.
+        - article [ref=e74]:
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: Graph View
+              - heading "No graph seed selected" [level=4] [ref=e78]
+            - generic [ref=e79]: empty
+          - paragraph [ref=e80]: No graph loaded yet.
+          - paragraph [ref=e81]: Load a note or board graph to inspect the projected neighborhood.
+    - complementary [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Agent" [level=4] [ref=e47]
+        - button "Close agent panel" [ref=e48] [cursor=pointer]:
+          - img [ref=e49]
+      - generic [ref=e52]: I'm your Agentic Memory assistant. Ask me about your graph, notes, or canvas.
+      - generic [ref=e53]:
+        - textbox "Ask the agent..." [ref=e54]
+        - button "Send" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+  - generic [ref=e59] [cursor=pointer]:
+    - generic [ref=e60]: "> CYPHER"
+    - generic [ref=e61]: Query your memory graph

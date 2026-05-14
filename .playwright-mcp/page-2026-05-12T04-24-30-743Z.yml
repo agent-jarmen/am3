@@ -1,0 +1,1 @@
+- generic [ref=e3]: "Dashboard failed: Request failed for /api/openclaw/search/recent?limit=12: 401 {\"detail\":\"{\\\"error\\\":{\\\"code\\\":\\\"auth_missing_api_key\\\",\\\"message\\\":\\\"Missing API key.\\\",\\\"request_id\\\":\\\"dd4a7ffe-6735-41cb-be5e-f9082546c5aa\\\",\\\"status\\\":401}}\"}"

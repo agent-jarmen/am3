@@ -1,0 +1,28 @@
+# Example systemd unit for the hosted/public Agentic Memory SpacetimeDB sidecar.
+#
+# This service is intentionally separate from am-server. Public hosted research
+# and conversation retrieval depend on SpacetimeDB being supervised and
+# restartable; running it by hand with `nohup spacetime start ...` is acceptable
+# for emergency repair but not for production.
+#
+# Install example:
+#   sudo cp deploy/systemd/spacetimedb.service.example /etc/systemd/system/spacetimedb.service
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now spacetimedb
+
+[Unit]
+Description=Agentic Memory SpacetimeDB temporal sidecar
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=josh
+Group=josh
+ExecStart=/home/josh/.local/bin/spacetime start --listen-addr 127.0.0.1:3001 --data-dir /home/josh/.local/share/spacetime/data --non-interactive
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

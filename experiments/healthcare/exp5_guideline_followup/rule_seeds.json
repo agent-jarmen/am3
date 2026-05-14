@@ -1,0 +1,140 @@
+[
+  {
+    "rule_id": "exp5_seed_diabetes_abnormal_glucose_followup",
+    "status": "review_needed",
+    "authority": {
+      "source_name": "American Diabetes Association",
+      "citation_url": "https://professional.diabetes.org/standards-of-care/practice-guidelines-resources",
+      "guideline_title": "Standards of Care in Diabetes",
+      "publication_or_update_date": "2026",
+      "section": "To be selected during clinical review",
+      "evidence_strength": "review_needed"
+    },
+    "target_population": {
+      "age_range": "adult_or_any_if_synthea_supports",
+      "condition_patterns": ["diabetes", "prediabetes"],
+      "medication_patterns": [],
+      "observation_patterns": ["glucose", "hemoglobin a1c", "a1c"],
+      "encounter_patterns": []
+    },
+    "trigger_criteria": [
+      {
+        "criterion_id": "condition_or_repeated_abnormal_observation",
+        "description": "Patient has diabetes/prediabetes history or repeated abnormal glucose-related observations.",
+        "evidence_query_hint": "condition descriptions containing diabetes/prediabetes OR observation descriptions containing glucose/A1c with abnormal values",
+        "time_window": "longitudinal_before_snapshot"
+      },
+      {
+        "criterion_id": "missing_recent_followup",
+        "description": "No recent follow-up evidence found after the abnormal pattern.",
+        "evidence_query_hint": "absence of follow-up encounter, repeat glucose/A1c, medication review, or relevant procedure in configured window",
+        "time_window": "configurable_90_to_180_days"
+      }
+    ],
+    "exclusions": ["end-of-life/hospice evidence if present", "pregnancy-specific diabetes rules should be separate"],
+    "recommended_action": {
+      "summary": "Flag for diabetes-focused follow-up or review of abnormal glucose-related trend.",
+      "action_type": "follow_up",
+      "urgency": "soon"
+    },
+    "evaluation": {
+      "positive_case_definition": "Patient matches the computable trigger and lacks follow-up evidence in the configured window.",
+      "negative_case_definition": "Patient lacks abnormal diabetes/glucose pattern or has clear follow-up evidence.",
+      "required_trace_elements": ["condition_or_observation_evidence", "dates", "missing_followup_window", "authority_citation"],
+      "primary_metrics": ["patient_set_precision", "patient_set_recall", "patient_set_f1", "citation_validity", "grounded_trace_completeness"]
+    },
+    "notes": "Seed rule only. Needs clinician review and value-threshold definition before execution."
+  },
+  {
+    "rule_id": "exp5_seed_coronary_disease_medication_gap",
+    "status": "review_needed",
+    "authority": {
+      "source_name": "ACC/AHA",
+      "citation_url": "https://www.acc.org/guidelines/guidelines/2023/07/20/12/34/chronic-coronary-disease",
+      "guideline_title": "2023 Guideline for the Management of Patients With Chronic Coronary Disease",
+      "publication_or_update_date": "2023",
+      "section": "To be selected during clinical review",
+      "evidence_strength": "review_needed"
+    },
+    "target_population": {
+      "age_range": "adult",
+      "condition_patterns": ["coronary heart disease", "chronic coronary disease", "myocardial infarction"],
+      "medication_patterns": ["statin", "atorvastatin", "simvastatin", "rosuvastatin", "pravastatin"],
+      "observation_patterns": ["cholesterol", "ldl"],
+      "encounter_patterns": []
+    },
+    "trigger_criteria": [
+      {
+        "criterion_id": "coronary_condition",
+        "description": "Patient has coronary/chronic coronary disease evidence.",
+        "evidence_query_hint": "condition descriptions containing coronary disease or myocardial infarction",
+        "time_window": "longitudinal_before_snapshot"
+      },
+      {
+        "criterion_id": "missing_or_stale_lipid_management_evidence",
+        "description": "Chart lacks expected lipid/statin-related management evidence in the configured lookback.",
+        "evidence_query_hint": "absence of statin-like medication or lipid follow-up evidence depending on final rule definition",
+        "time_window": "configurable_180_to_365_days"
+      }
+    ],
+    "exclusions": ["documented statin intolerance if present", "age or frailty exclusions require clinical review"],
+    "recommended_action": {
+      "summary": "Flag coronary disease patient for lipid/statin management review.",
+      "action_type": "medication_review",
+      "urgency": "routine"
+    },
+    "evaluation": {
+      "positive_case_definition": "Patient has coronary disease and lacks the final rule's required management evidence.",
+      "negative_case_definition": "Patient lacks coronary disease or has clear management/follow-up evidence.",
+      "required_trace_elements": ["coronary_condition_evidence", "medication_or_lipid_evidence", "dates", "authority_citation"],
+      "primary_metrics": ["patient_set_precision", "patient_set_recall", "patient_set_f1", "grounded_trace_completeness"]
+    },
+    "notes": "Seed rule only. Needs exact authority section and Synthea medication vocabulary audit."
+  },
+  {
+    "rule_id": "exp5_seed_asthma_recurrent_respiratory_followup",
+    "status": "review_needed",
+    "authority": {
+      "source_name": "NHLBI",
+      "citation_url": "https://www.nhlbi.nih.gov/resources/2020-focused-updates-asthma-management-guidelines",
+      "guideline_title": "2020 Focused Updates to the Asthma Management Guidelines",
+      "publication_or_update_date": "2020",
+      "section": "To be selected during clinical review",
+      "evidence_strength": "review_needed"
+    },
+    "target_population": {
+      "age_range": "child_or_adult_depending_on_final_rule",
+      "condition_patterns": ["asthma"],
+      "medication_patterns": ["albuterol", "rescue", "inhaler"],
+      "observation_patterns": ["respiratory"],
+      "encounter_patterns": ["respiratory", "wheezing", "asthma"]
+    },
+    "trigger_criteria": [
+      {
+        "criterion_id": "asthma_or_recurrent_respiratory_pattern",
+        "description": "Asthma diagnosis or repeated respiratory-related encounters/medications.",
+        "evidence_query_hint": "asthma condition plus repeated respiratory encounters/procedures/medications",
+        "time_window": "longitudinal_before_snapshot"
+      },
+      {
+        "criterion_id": "followup_or_control_review_signal",
+        "description": "Pattern suggests a need for asthma control/follow-up review.",
+        "evidence_query_hint": "repeated acute respiratory rows without clear follow-up/control review in configured window",
+        "time_window": "configurable_90_to_180_days"
+      }
+    ],
+    "exclusions": ["single self-limited URI-only episode", "final age-specific exclusions need review"],
+    "recommended_action": {
+      "summary": "Flag for asthma/respiratory follow-up review when repeated pattern evidence is present.",
+      "action_type": "follow_up",
+      "urgency": "routine"
+    },
+    "evaluation": {
+      "positive_case_definition": "Patient has asthma/recurrent respiratory pattern and lacks clear follow-up/control-review evidence.",
+      "negative_case_definition": "Patient has no repeated pattern or has clear follow-up/control-review evidence.",
+      "required_trace_elements": ["condition_or_encounter_pattern", "medication_or_procedure_pattern", "dates", "authority_citation"],
+      "primary_metrics": ["patient_set_precision", "patient_set_recall", "patient_set_f1", "grounded_trace_completeness"]
+    },
+    "notes": "Seed rule only. Needs Synthea vocabulary audit to avoid weak respiratory-noise tasks."
+  }
+]

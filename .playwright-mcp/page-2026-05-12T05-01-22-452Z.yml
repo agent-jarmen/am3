@@ -1,0 +1,32 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button "Toggle sidebar" [ref=e5] [cursor=pointer]:
+      - img [ref=e6]
+    - generic [ref=e8]: Agentic Memory
+    - generic [ref=e11]: Agent
+    - button "Toggle agent panel" [ref=e12] [cursor=pointer]:
+      - img [ref=e13]
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e20]: Navigate
+        - button "Explore" [ref=e22] [cursor=pointer]
+        - button "Canvases" [ref=e24] [cursor=pointer]
+        - button "Canvas" [ref=e26] [cursor=pointer]
+        - button "Draw" [ref=e28] [cursor=pointer]
+        - button "Settings" [ref=e30] [cursor=pointer]
+    - main [ref=e31]:
+      - paragraph [ref=e53]: Loading graph...
+    - complementary [ref=e33]:
+      - generic [ref=e34]:
+        - heading "Agent" [level=4] [ref=e35]
+        - button "Close agent panel" [ref=e36] [cursor=pointer]:
+          - img [ref=e37]
+      - generic [ref=e40]: I'm your Agentic Memory assistant. Ask me about your graph, notes, or canvas.
+      - generic [ref=e41]:
+        - textbox "Ask the agent..." [ref=e42]
+        - button "Send" [ref=e43] [cursor=pointer]:
+          - img [ref=e44]
+  - generic [ref=e47] [cursor=pointer]:
+    - generic [ref=e48]: "> CYPHER"
+    - generic [ref=e49]: Query your memory graph

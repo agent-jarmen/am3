@@ -1,0 +1,1 @@
+- generic [ref=e3]: "Dashboard failed: Request failed for /api/openclaw/health/detailed: 503 {\"detail\":\"Backend API unavailable at https://ladybug-binjk.sprites.app. Start the Agentic Memory backend or update the shell backend URL.\"}"

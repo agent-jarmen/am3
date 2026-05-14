@@ -1,0 +1,1 @@
+- generic [ref=e3]: "Dashboard failed: Request failed for /api/product/status: 401 {\"detail\":\"{\\\"error\\\":{\\\"code\\\":\\\"auth_missing_api_key\\\",\\\"message\\\":\\\"Missing API key.\\\",\\\"request_id\\\":\\\"24d01403-26df-442b-8e15-be58aeee86ff\\\",\\\"status\\\":401}}\"}"

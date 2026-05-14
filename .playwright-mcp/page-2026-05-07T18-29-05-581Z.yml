@@ -1,0 +1,188 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button "Toggle sidebar" [ref=e5] [cursor=pointer]:
+      - img [ref=e6]
+    - generic [ref=e8]: Agentic Memory
+    - navigation [ref=e9]:
+      - button "Graph" [ref=e10] [cursor=pointer]
+      - button "Notes" [ref=e11] [cursor=pointer]
+      - button "Boards" [ref=e12] [cursor=pointer]
+      - button "Canvas" [active] [ref=e13] [cursor=pointer]
+      - button "Settings" [ref=e14] [cursor=pointer]
+    - generic [ref=e17]: Agent
+    - button "Toggle agent panel" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e22]:
+    - complementary [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e26]: Navigate
+        - button "Graph" [ref=e27] [cursor=pointer]
+        - button "Notes" [ref=e28] [cursor=pointer]
+        - button "Boards" [ref=e29] [cursor=pointer]
+        - button "Canvas" [ref=e30] [cursor=pointer]
+        - button "Settings" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - generic [ref=e34]: Workspace
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: Workspace ID
+            - textbox "Workspace ID" [ref=e38]: default
+          - generic [ref=e39]:
+            - generic [ref=e40]: Project ID
+            - textbox "Project ID" [ref=e41]:
+              - /placeholder: optional
+          - button "Load Workspace" [ref=e42] [cursor=pointer]
+    - main [ref=e43]:
+      - generic [ref=e63]:
+        - complementary [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - generic [ref=e67]:
+                - generic [ref=e68]: Documents
+                - heading "Note Store" [level=4] [ref=e69]
+              - generic [ref=e70]: 1 notes
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - generic [ref=e73]: Title
+                - textbox "Title" [ref=e74]:
+                  - /placeholder: Agent workspace plan
+              - generic [ref=e75]:
+                - generic [ref=e76]: Summary
+                - textbox "Summary" [ref=e77]:
+                  - /placeholder: Why this page belongs on the canvas
+              - generic [ref=e78]:
+                - generic [ref=e79]: Body
+                - generic [ref=e80]:
+                  - toolbar [ref=e81]:
+                    - generic [ref=e82]:
+                      - group [ref=e83]:
+                        - radio "Undo Ctrl+Z" [disabled]:
+                          - generic:
+                            - img
+                      - group [ref=e84]:
+                        - radio "Redo Ctrl+Y" [disabled]:
+                          - generic:
+                            - img
+                    - separator [ref=e85]
+                    - combobox "Block type" [ref=e87] [cursor=pointer]:
+                      - generic: Block type
+                      - img [ref=e89]
+                    - combobox [ref=e91]
+                    - generic [ref=e92]:
+                      - group [ref=e93]:
+                        - radio "Bold" [ref=e94]:
+                          - img [ref=e96]
+                      - group [ref=e98]:
+                        - radio "Italic" [ref=e99]:
+                          - img [ref=e101]
+                      - group [ref=e103]:
+                        - radio "Underline" [ref=e104]:
+                          - img [ref=e106]
+                    - group [ref=e109]:
+                      - radio "Inline code format" [ref=e110]:
+                        - img [ref=e112]
+                    - separator [ref=e114]
+                    - group "toggle group" [ref=e116]:
+                      - radio "Bulleted list" [ref=e117]:
+                        - img [ref=e119]
+                      - radio "Numbered list" [ref=e121]:
+                        - img [ref=e123]
+                      - radio "Check list" [ref=e125]:
+                        - img [ref=e127]
+                    - button "Create link" [ref=e129]:
+                      - img [ref=e131]
+                    - button "Insert Table" [ref=e133]:
+                      - img [ref=e135]
+                    - button "Insert thematic break" [ref=e137]:
+                      - img [ref=e139]
+                    - group "toggle group" [ref=e143]:
+                      - radio "Rich text" [checked] [ref=e144]:
+                        - img [ref=e146]
+                      - radio "Diff mode" [ref=e151]:
+                        - img [ref=e153]
+                      - radio "Source mode" [ref=e158]:
+                        - img [ref=e160]
+                  - generic [ref=e166]:
+                    - textbox "editable markdown" [ref=e168]:
+                      - paragraph [ref=e169]
+                    - generic:
+                      - paragraph
+              - generic [ref=e170]:
+                - generic [ref=e171]: Tags
+                - textbox "Tags" [ref=e172]:
+                  - /placeholder: agents, canvas, graph
+              - button "Create note" [ref=e173] [cursor=pointer]
+            - button "Smoke Markdown Note Created during correct-worktree smoke test. smoke" [ref=e175] [cursor=pointer]:
+              - strong [ref=e176]: Smoke Markdown Note
+              - generic [ref=e177]: Created during correct-worktree smoke test.
+              - generic [ref=e178]: smoke
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - generic [ref=e181]:
+                - generic [ref=e182]: Boards
+                - heading "Canvas Assets" [level=4] [ref=e183]
+              - generic [ref=e184]: 2 boards
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - generic [ref=e187]: Board Title
+                - textbox "Board Title" [ref=e188]:
+                  - /placeholder: Research map
+              - generic [ref=e189]:
+                - generic [ref=e190]: Description
+                - textbox "Description" [ref=e191]:
+                  - /placeholder: Intentional board summary for later manual ingest
+              - generic [ref=e192]:
+                - generic [ref=e193]: Tags
+                - textbox "Tags" [ref=e194]:
+                  - /placeholder: strategy, workspace
+              - button "Create board" [ref=e195] [cursor=pointer]
+            - generic [ref=e196]:
+              - button "example example 1 objects • 0 connectors • not_ingested" [ref=e197] [cursor=pointer]:
+                - strong [ref=e198]: example
+                - generic [ref=e199]: example
+                - generic [ref=e200]: 1 objects • 0 connectors • not_ingested
+              - button "example example 0 objects • 0 connectors • not_ingested" [ref=e201] [cursor=pointer]:
+                - strong [ref=e202]: example
+                - generic [ref=e203]: example
+                - generic [ref=e204]: 0 objects • 0 connectors • not_ingested
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e208]: Infinite Canvas
+              - heading "example" [level=4] [ref=e209]
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - button "Load board graph" [ref=e212] [cursor=pointer]
+                - button "Save board" [ref=e213] [cursor=pointer]
+                - button "Launch full canvas" [ref=e214] [cursor=pointer]
+              - generic [ref=e215]:
+                - button "Add selected note" [ref=e216] [cursor=pointer]
+                - button "Edit selected note" [ref=e217] [cursor=pointer]
+                - button "Manual ingest" [ref=e218] [cursor=pointer]
+          - generic "Locked canvas preview" [ref=e219]:
+            - generic [ref=e223]:
+              - generic [ref=e224]: Locked Preview Viewport
+              - strong [ref=e225]: 1 objects
+              - paragraph [ref=e226]: 0 connectors ready for full-canvas inspection.
+              - button "Launch full canvas" [ref=e227] [cursor=pointer]
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - strong [ref=e230]: Board summary
+              - paragraph [ref=e231]: example
+              - paragraph [ref=e232]: 1 objects • 0 connectors
+            - generic [ref=e233]:
+              - strong [ref=e234]: Selected note for placement
+              - paragraph [ref=e235]: Smoke Markdown Note
+    - complementary [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Agent" [level=4] [ref=e47]
+        - button "Close agent panel" [ref=e48] [cursor=pointer]:
+          - img [ref=e49]
+      - generic [ref=e52]: I'm your Agentic Memory assistant. Ask me about your graph, notes, or canvas.
+      - generic [ref=e53]:
+        - textbox "Ask the agent..." [ref=e54]
+        - button "Send" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+  - generic [ref=e59] [cursor=pointer]:
+    - generic [ref=e60]: "> CYPHER"
+    - generic [ref=e61]: Query your memory graph

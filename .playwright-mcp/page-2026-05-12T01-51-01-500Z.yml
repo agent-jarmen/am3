@@ -1,0 +1,105 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+    - navigation [ref=e6]:
+      - button "Overview" [ref=e7] [cursor=pointer]
+      - button "Agents" [ref=e8] [cursor=pointer]
+      - button "Memory" [ref=e9] [cursor=pointer]
+      - button "Search" [ref=e10] [cursor=pointer]
+      - button "Workspace" [ref=e11] [cursor=pointer]
+      - button "Settings" [ref=e12] [cursor=pointer]
+    - generic [ref=e15]: Agent
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e20]: Control Plane
+        - paragraph [ref=e21]: Operator-grade visibility for OpenClaw memory capture, search quality, and workspace state.
+      - generic [ref=e22]:
+        - generic [ref=e24]: Backend
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: URL
+            - generic [ref=e28]: https://rt-c84ba9f0f933f9bb.agentmemorylabs.app
+          - generic [ref=e29]:
+            - generic [ref=e30]: Auth
+            - generic [ref=e31]: Configured
+      - generic [ref=e32]:
+        - generic [ref=e34]: Views
+        - button "Overview" [ref=e35] [cursor=pointer]
+        - button "Agents" [ref=e36] [cursor=pointer]
+        - button "Memory" [ref=e37] [cursor=pointer]
+        - button "Search" [ref=e38] [cursor=pointer]
+        - button "Workspace" [active] [ref=e39] [cursor=pointer]
+        - button "Settings" [ref=e40] [cursor=pointer]
+      - generic [ref=e41]:
+        - button "Scopes −" [ref=e42] [cursor=pointer]:
+          - generic [ref=e43]: Scopes
+          - generic [ref=e44]: −
+        - generic [ref=e45]:
+          - generic [ref=e46]: Repos
+          - button "m26pipeline 22842" [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]: m26pipeline
+            - generic [ref=e49]: "22842"
+          - button "agentic-memory 15409" [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]: agentic-memory
+            - generic [ref=e52]: "15409"
+          - button "AI-CONTENT-CREATION-PIPELINE 979" [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]: AI-CONTENT-CREATION-PIPELINE
+            - generic [ref=e55]: "979"
+          - button "agentic-memory-vm-branch 968" [ref=e56] [cursor=pointer]:
+            - generic [ref=e57]: agentic-memory-vm-branch
+            - generic [ref=e58]: "968"
+          - button "app 5" [ref=e59] [cursor=pointer]:
+            - generic [ref=e60]: app
+            - generic [ref=e61]: "5"
+        - generic [ref=e62]:
+          - generic [ref=e63]: Projects
+          - button "agentic-memory 114" [ref=e64] [cursor=pointer]:
+            - generic [ref=e65]: agentic-memory
+            - generic [ref=e66]: "114"
+          - button "jarmen423/agentic-memory 29" [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]: jarmen423/agentic-memory
+            - generic [ref=e69]: "29"
+          - button "D:\\code\\agentic-memory 23" [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]: D:\code\agentic-memory
+            - generic [ref=e72]: "23"
+          - button "D:\\code\\agentic-memory-vm-branch 20" [ref=e73] [cursor=pointer]:
+            - generic [ref=e74]: D:\code\agentic-memory-vm-branch
+            - generic [ref=e75]: "20"
+          - button "web-capture-extension 18" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: web-capture-extension
+            - generic [ref=e78]: "18"
+          - button "agentic-memory-obsidian-clone 11" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: agentic-memory-obsidian-clone
+            - generic [ref=e81]: "11"
+          - button "job-search 6" [ref=e82] [cursor=pointer]:
+            - generic [ref=e83]: job-search
+            - generic [ref=e84]: "6"
+        - button "Clear scope" [ref=e86] [cursor=pointer]
+    - main [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]: OpenClaw Fleet
+          - heading "Dashboard" [level=2] [ref=e91]
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e94]: Health Score
+            - generic [ref=e95]: "70"
+          - button "Refresh" [ref=e129] [cursor=pointer]
+      - generic [ref=e130]:
+        - generic:
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - textbox "Search notes or graph entities" [ref=e133]
+              - button "Search" [ref=e134] [cursor=pointer]
+            - generic [ref=e135]:
+              - button "Canvas mode" [ref=e136] [cursor=pointer]
+              - generic [ref=e137]: 173 nodes / 172 edges
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - strong [ref=e140]: Explore
+              - generic [ref=e141]: 173 nodes / 172 visible edges
+            - generic [ref=e142]:
+              - button "Fit" [ref=e143] [cursor=pointer]
+              - button "Pause" [ref=e144] [cursor=pointer]
+              - button "Hide labels" [ref=e145] [cursor=pointer]

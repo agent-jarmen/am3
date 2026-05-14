@@ -1,0 +1,71 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Agentic Memory
+    - navigation [ref=e6]:
+      - button "Overview" [ref=e7] [cursor=pointer]
+      - button "Agents" [ref=e8] [cursor=pointer]
+      - button "Memory" [ref=e9] [cursor=pointer]
+      - button "Search" [ref=e10] [cursor=pointer]
+      - button "Workspace" [ref=e11] [cursor=pointer]
+      - button "Settings" [ref=e12] [cursor=pointer]
+    - generic [ref=e15]: Agent
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e20]: Control Plane
+        - paragraph [ref=e21]: Operator-grade visibility for OpenClaw memory capture, search quality, and workspace state.
+      - generic [ref=e22]:
+        - generic [ref=e24]: Backend
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: URL
+            - generic [ref=e28]: https://ladybug-binjk.sprites.app
+          - generic [ref=e29]:
+            - generic [ref=e30]: Auth
+            - generic [ref=e31]: Configured
+      - generic [ref=e32]:
+        - generic [ref=e34]: Views
+        - button "Overview" [ref=e35] [cursor=pointer]
+        - button "Agents" [ref=e36] [cursor=pointer]
+        - button "Memory" [ref=e37] [cursor=pointer]
+        - button "Search" [ref=e38] [cursor=pointer]
+        - button "Workspace" [ref=e39] [cursor=pointer]
+        - button "Settings" [ref=e40] [cursor=pointer]
+    - main [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: OpenClaw Fleet
+          - heading "Dashboard" [level=2] [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: Health Score
+            - generic [ref=e49]: "40"
+          - button "Refreshing..." [ref=e50] [cursor=pointer]
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]: Active Agents
+          - generic [ref=e54]: "0"
+          - generic [ref=e55]: Distinct OpenClaw agent ids currently registered in product state.
+        - generic [ref=e56]:
+          - generic [ref=e57]: Turns Ingested
+          - generic [ref=e58]: "0"
+          - generic [ref=e59]: "Successful `/openclaw/memory/ingest-turn` requests observed since process start."
+        - generic [ref=e60]:
+          - generic [ref=e61]: Searches
+          - generic [ref=e62]: "0"
+          - generic [ref=e63]: "Successful `/openclaw/memory/search` requests observed since process start."
+        - generic [ref=e64]:
+          - generic [ref=e65]: Health Score
+          - generic [ref=e66]: 40/100
+          - generic [ref=e67]: Heuristic score derived from runtime component status and normalized API errors.
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - heading "Runtime Summary" [level=4] [ref=e71]
+          - generic [ref=e72]:
+            - generic [ref=e73] [cursor=pointer]: "Repos tracked: 2"
+            - generic [ref=e74] [cursor=pointer]: "Integrations: 0"
+            - generic [ref=e75] [cursor=pointer]: "Active projects: 0"
+            - generic [ref=e76] [cursor=pointer]: "Event log size: 0"
+        - generic [ref=e77]:
+          - heading "Recent Search Activity" [level=4] [ref=e79]
+          - generic [ref=e81]: No search activity recorded yet.

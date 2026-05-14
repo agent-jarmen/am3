@@ -1,0 +1,1 @@
+- generic [ref=e3]: "Dashboard failed: Request failed for /api/openclaw/metrics/summary: 503 {\"detail\":\"Backend API unavailable at https://rt-c84ba9f0f933f9bb.agentmemorylabs.app. Start the Agentic Memory backend or update the shell backend URL.\"}"
